@@ -1,0 +1,6 @@
+{
+  "test": true,
+  "status": "IDLE",
+  "scheduled_at": "2000-01-01T00:00:00+09:00",
+  "note": "Synthetic example only; not actual activity."
+}
